@@ -1,0 +1,11 @@
+[path-1]
+name=test-1
+baseurl=file:///mount_point_name/AppStream
+enabled=1
+gpgcheck=0
+
+[path-2]
+name=test-2
+baseurl=file:///mount_point_name/BaseOS
+enabled=1
+gpgcheck=0
